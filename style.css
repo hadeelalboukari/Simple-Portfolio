@@ -1,0 +1,152 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+header{
+    width: 100vw;
+    height: 100vh;
+    background-color: #bbe0ecda;
+    position: relative;
+}
+#photo1{
+  position: absolute;
+    top: 30px;
+    left: 55%;
+    
+}
+#photo2{
+  position: relative;
+    left: 13%;
+    top: 200px;
+    width: 370px; 
+    z-index: 10;
+}
+.photo3{
+position: absolute;
+ bottom: 0; 
+ left: 51%; 
+transform: translateX(-50%);
+display: block; 
+width: 800px;
+}
+.photo4{
+position: relative;
+left: 35%;
+top: 30px;
+border: 2px solid rgb(64, 64, 236);
+border-radius: 50%;
+}
+h1,h3{
+  position: relative;
+   left: 40%;  
+}
+h1{
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 70px;
+  position: absolute;
+  top: 30%;
+}
+h3{
+  font-family: "Dancing Script", cursive;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 60px;
+  position: absolute;
+  top: 42%;
+}
+p{
+  text-align: center;
+  position: relative;
+  top:60px;
+}
+.name{
+  font-size:65px;
+}
+.dots {
+   display: flex;
+   margin-left: 44%;
+   margin-top: 6%;
+   gap: 10px;
+} 
+.dots span { 
+  width: 6px;
+   height: 7px;
+    background-color: #061E29;
+    border-radius: 50%;
+}
+.photo5{
+ border: 2px solid rgb(64, 64, 236);
+border-radius: 50%;
+position:absolute;
+left: 20%;
+margin-top: 15%;
+}
+
+.skills-section {
+  display: flex;          
+  align-items: center;                
+  margin: 50px auto;          
+  margin-left: 37%;
+ 
+}
+
+.skills-text {
+  max-width: 400px;      
+}
+
+.Skills1 {
+  font-size: 30px;
+  color: #001F3F;
+  margin-bottom: 10px;
+  
+  
+}
+
+.p1 {
+  font-size: 16px;
+  line-height: 1.5;
+}
+.p2{
+  font-size: 60px;
+  position: relative;
+  left: -20px;
+  color: #70B2B2;
+}
+.p3{
+   color: #70B2B2;
+   font-weight: bold;
+   font-size: 30px;
+   color: #456882;
+}
+button{
+  position: relative;
+  left: 41%;
+  bottom: -60px;
+  font-size: 20px;
+  color: #ffff;
+  background-color: #70B2B2;
+  border: none;
+  border-radius: 10px;
+  width: 200px;
+  height: 50px;
+}
+.finall{
+ width: 100vw;
+  height: 150px;
+  background-color: #70B2B2;
+  margin-top: 20px;
+  text-align: center;
+  
+}
+a{
+  position: relative;
+  top: 50px;
+  left: -30px;
+  text-decoration: none;
+  color: #456882;
+  font-size: 20px;
+  
+}
